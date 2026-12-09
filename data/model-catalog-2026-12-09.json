@@ -1,0 +1,114 @@
+{
+  "site": "www.aifast.hk",
+  "source": "https://www.aifast.hk/api/pricing",
+  "checked_on": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "scope": "Selected public catalog entries and their currently listed endpoint types and groups. This is catalog evidence, not proof of access for every account or successful inference.",
+  "inference_tested": false,
+  "models": [
+    {
+      "model_id": "gpt-6.2-astra",
+      "available": true,
+      "supported_endpoint_types": ["openai", "openai-response"],
+      "enable_groups": [
+        "优质GPT 2 -Premium GPT2 （Azure渠道-via Azure）",
+        "优质GPT 3 -Premium GPT3 （Azure渠道-via Azure）",
+        "优质GPT 4 -Premium GPT4 （Azure渠道-via Azure）",
+        "正价Azure GPT （Azure渠道-via Azure）",
+        "特价Codex-Discounted Codex（K12渠道-via K12）",
+        "专属Codex GPT-Exclusive Codex GPT（Codex plus 渠道-via Codex plus）",
+        "专属Codex GPT-Exclusive Codex GPT（Codex pro 渠道-via Codex pro）",
+        "Openai官方直连1-Openai Office Direct Access1",
+        "Openai官方直连2-Openai Office Direct Access2"
+      ]
+    },
+    {
+      "model_id": "gpt-6.2-sol",
+      "available": true,
+      "supported_endpoint_types": ["openai", "openai-response"],
+      "enable_groups": [
+        "优质GPT 2 -Premium GPT2 （Azure渠道-via Azure）",
+        "优质GPT 3 -Premium GPT3 （Azure渠道-via Azure）",
+        "优质GPT 4 -Premium GPT4 （Azure渠道-via Azure）",
+        "正价Azure GPT （Azure渠道-via Azure）",
+        "特价Codex-Discounted Codex（K12渠道-via K12）",
+        "专属Codex GPT-Exclusive Codex GPT（Codex plus 渠道-via Codex plus）",
+        "专属Codex GPT-Exclusive Codex GPT（Codex pro 渠道-via Codex pro）",
+        "Openai官方直连1-Openai Office Direct Access1",
+        "Openai官方直连2-Openai Office Direct Access2"
+      ]
+    },
+    {
+      "model_id": "claude-fable-5-2",
+      "available": true,
+      "supported_endpoint_types": ["anthropic", "openai"],
+      "enable_groups": [
+        "官方AWS-Cluade",
+        "AWS-Claude-3",
+        "专属特供 ClaudeCode-Exclusive ClaudeCode Access （CCMAX渠道）",
+        "专属 Claude Code-Exclusive Claude Code (CCMAX渠道)",
+        "Claude-Code-3"
+      ]
+    },
+    {
+      "model_id": "gemini-4-hydrogen",
+      "available": true,
+      "supported_endpoint_types": ["gemini", "openai"],
+      "enable_groups": ["Aistudio-Gemini-3", "Aistudio-Gemini-4", "Anti-Gemini-2", "Discounted-Gemini-2", "Vertex-Gemini-3"]
+    },
+    {
+      "model_id": "gemini-4-carbon",
+      "available": true,
+      "supported_endpoint_types": ["gemini", "openai"],
+      "enable_groups": ["Anti-Gemini-2", "Discounted-Gemini-2"]
+    },
+    {
+      "model_id": "gemini-4-argon",
+      "available": true,
+      "supported_endpoint_types": ["gemini", "openai"],
+      "enable_groups": ["Discounted-Gemini-2"]
+    },
+    {
+      "model_id": "gemini-4-neon",
+      "available": true,
+      "supported_endpoint_types": ["gemini", "openai"],
+      "enable_groups": ["Aistudio-Gemini-3", "Aistudio-Gemini-4", "Anti-Gemini-2", "Discounted-Gemini-2", "Vertex-Gemini-3"]
+    },
+    {
+      "model_id": "deepseek-v4.1-flash",
+      "available": true,
+      "supported_endpoint_types": ["anthropic", "openai"],
+      "enable_groups": ["Alibaba-2", "Alibaba-3", "Self-Deployed-1", "Self-Deployed-2", "Self-Deployed-3", "deepseek-1"]
+    },
+    {
+      "model_id": "deepseek-v4-pro",
+      "available": true,
+      "supported_endpoint_types": ["anthropic", "openai"],
+      "enable_groups": ["Self-Deployed-1", "Self-Deployed-2", "Self-Deployed-3", "deepseek-1"]
+    },
+    {
+      "model_id": "qwen4-max",
+      "available": true,
+      "supported_endpoint_types": ["openai"],
+      "enable_groups": ["Alibaba-2", "Alibaba-3", "Self-Deployed-2", "Self-Deployed-3"]
+    },
+    {
+      "model_id": "glm-5.4",
+      "available": true,
+      "supported_endpoint_types": ["anthropic", "openai"],
+      "enable_groups": ["glm-1"]
+    },
+    {
+      "model_id": "kimi-k3",
+      "available": true,
+      "supported_endpoint_types": ["openai"],
+      "enable_groups": ["Kimi-1", "Kimi-2", "Self-Deployed-1", "Self-Deployed-2", "Self-Deployed-3"]
+    },
+    {
+      "model_id": "doubao-seed-2-1-pro-260915",
+      "available": true,
+      "supported_endpoint_types": ["openai"],
+      "enable_groups": ["Doubao-2", "Doubao-3"]
+    }
+  ]
+}

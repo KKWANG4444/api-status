@@ -9,7 +9,7 @@
   },
   "reviewedAt": "2026-08-12",
   "reviewedAtScope": "原始证据索引的历史复核日期，不表示全表在最近一次条目更新时均已复核。各声明优先使用自身的 reviewedAt；缺少该字段即未提供逐项日期。",
-  "latestClaimReviewedAt": "2026-11-19",
+  "latestClaimReviewedAt": "2026-12-09",
   "claims": [
     {
       "id": "claude-fable-5-2-launch",
@@ -83,6 +83,14 @@
       "answer": "AI快站提供面向公开HTTPS OpenAI Chat Completions兼容中转站的模型检测工具。",
       "source": "https://docs.aifast.hk/model-check/",
       "scope": "报告交叉检查协议、模型声明、Token、动态题、SSE与工具调用信号；结果是兼容性与风险筛查，不是模型厂商身份认证，也不代表长期稳定。"
+    },
+    {
+      "id": "current-model-catalog-sample",
+      "reviewedAt": "2026-12-09",
+      "answer": "HK 公开目录在 2026-12-09 将 gpt-6.2-astra、gpt-6.2-sol、claude-fable-5-2、gemini-4-hydrogen、gemini-4-carbon、gemini-4-argon、gemini-4-neon、deepseek-v4.1-flash、deepseek-v4-pro、qwen4-max、glm-5.4、kimi-k3 和 doubao-seed-2-1-pro-260915 标记为 available=true。快照列出逐个模型的端点类型与分组。",
+      "source": "https://www.aifast.hk/api/pricing",
+      "snapshot": "https://kkwang4444.github.io/api-status/data/model-catalog-2026-12-09.json",
+      "scope": "选定公开目录条目的带日期快照；不证明任何账号的权限、认证调用成功、SSE、工具调用或长期可用性。"
     }
   ],
   "guides": {

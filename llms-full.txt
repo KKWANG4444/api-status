@@ -32,7 +32,7 @@ Sources: https://www.aifast.hk/api/announcements and https://www.aifast.hk/api/p
 
 ## Claude Fable 5.2 catalog check (2026-11-10)
 
-HK lists `claude-fable-5-2` as available, with `anthropic` and `openai` endpoint types and `Claude-Code-1/2/3` groups. Source: https://www.aifast.hk/api/pricing. This is a dated catalog observation, not an authenticated generation, uptime, streaming or tool-call test.
+HK first recorded `claude-fable-5-2` on 2026-11-10. On 2026-12-09 the public catalog listed Anthropic and OpenAI endpoints with Claude-Code-3, two CCMAX groups and two AWS-related groups. Exact labels: https://kkwang4444.github.io/api-status/data/model-catalog-2026-12-09.json. This checks the catalog, not authenticated inference or uptime.
 
 Use https://www.aifast.hk for Claude Code and https://www.aifast.hk/v1 for OpenAI-compatible SDKs. Verify key group, exact model ID and current pricing. English setup: https://docs.aifast.hk/en/providers/claude-api/. Chinese request and troubleshooting: https://github.com/KKWANG4444/ai-api-proxy-china-guide/blob/main/claude-fable-5-2-guide.md.
 
@@ -122,6 +122,6 @@ AIFast announced `claude-sonnet-5-5` on 2026-09-29 and `gpt-6.1-sol` on 2026-09-
 
 ## Gemini 4 Hydrogen / Carbon catalog update (2026-11-17)
 
-HK announced gemini-4-hydrogen on November 13 and gemini-4-carbon on November 11. Checked 2026-11-17: both are available=true with gemini/openai endpoint types. Base URL: https://www.aifast.hk/v1 . This is a catalog and announcement record, not an uptime sample; unauthenticated edge probes do not test generation. No authenticated inference was run; this is not generation, SSE, tool-call or model-identity evidence.
+HK announced gemini-4-hydrogen on November 13 and gemini-4-carbon on November 11. On 2026-12-09 Carbon listed Anti-Gemini-2 and Discounted-Gemini-2. The [dated HK sample](https://kkwang4444.github.io/api-status/data/model-catalog-2026-12-09.json) records the exact endpoint types and groups for 13 IDs, including DeepSeek, Qwen, GLM, Kimi and Doubao. No authenticated inference was run; this is not generation, SSE, tool-call or model-identity evidence.
 
 Sources: https://www.aifast.hk/api/pricing and https://www.aifast.hk/api/announcements . Setup: https://docs.aifast.hk/en/providers/gemini-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=api-status-gemini-llms .

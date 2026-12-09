@@ -262,6 +262,25 @@ for (const [id, source] of Object.entries({
 })) {
   if (claims.find((claim) => claim.id === id)?.source !== source) errors.push(`${id} 证据来源与声明性质不符`);
 }
+const current = claims.find((claim) => claim.id === 'current-model-catalog-sample');
+if (!current || current.snapshot !== `https://kkwang4444.github.io/api-status/data/model-catalog-${current.reviewedAt}.json`) {
+  errors.push('当期证据条目缺失或快照与核验日期不一致');
+} else {
+  const file = `data/model-catalog-${current.reviewedAt}.json`;
+  const sample = JSON.parse(await readFile(join(site, file), 'utf8'));
+  const page = await readFile(join(site, 'models/index.html'), 'utf8');
+  const ids = sample.models.map((model) => model.model_id);
+  if (!ids.length || new Set(ids).size !== ids.length || sample.source !== current.source ||
+      sample.checked_on !== current.reviewedAt || sample.inference_tested !== false || !page.includes(file)) {
+    errors.push('目录快照、核验范围与模型页不一致');
+  }
+  for (const model of sample.models) {
+    if (!current.answer.includes(model.model_id) || !page.includes('>' + model.model_id + '<') ||
+        model.available !== true || !model.enable_groups?.length || !model.supported_endpoint_types?.length) {
+      errors.push(`模型页、逐项证据或目录字段不完整：${model.model_id}`);
+    }
+  }
+}
 const fableClaim = claims.find((claim) => claim.id === 'claude-fable-5-2-launch');
 if (fableClaim?.reviewedAt !== '2026-11-10' || !fableClaim?.snapshot?.endsWith('/data/claude-fable-5-2.json')) errors.push('证据索引缺少 Fable 5.2 日期与快照');
 if (!/第一方/.test(claims.find((claim) => claim.id === 'service-availability')?.answer || '')) errors.push('可用性证据回答缺少第一方限定');

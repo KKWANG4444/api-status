@@ -11,7 +11,7 @@ Claude、GPT、Gemini 等国外模型支持国内直连、无需代理，平台�
 
 ## Claude Opus 5.6 与 Sonnet 5.6：2026-12-22 目录核对
 
-HK 公开目录将 Claude Opus 5.6（`claude-opus-5-6`）和 Claude Sonnet 5.6（`claude-sonnet-5-6`）标为可用。两者均列出两个 CCMAX 分组及 `anthropic`、`openai` 端点。目录状态不等于鉴权成功、模型可用率或工具调用实测。 [公开目录摘录](/api-status/data/claude-5-6.json) · [Claude 5.6 分组与接口核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=pages&utm_campaign=integration-guide&utm_content=claude56-status-zh#claude-5-6)
+HK 公开目录将 Claude Opus 5.6（`claude-opus-5-6`，两个 CCMAX 分组与 `Claude-Code-3`）和 Claude Sonnet 5.6（`claude-sonnet-5-6`，两个 CCMAX 分组）标为可用，均声明 `anthropic`、`openai` 端点；分组随平台动态更新，以实时目录与 Key 的 `/v1/models` 为准。目录状态不等于鉴权成功、模型可用率或工具调用实测。 [公开目录摘录](/api-status/data/claude-5-6.json) · [Claude 5.6 分组与接口核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=pages&utm_campaign=integration-guide&utm_content=claude56-status-zh#claude-5-6)
 
 以下为 2026-12-09 复核的部分目录示例；新模型端点与分组见[带日期的目录快照](/api-status/data/model-catalog-2026-12-09.json)。目录规模 500+ 是平台公布的产品口径。
 

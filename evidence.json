@@ -14,7 +14,7 @@
     {
       "id": "claude-5-6-catalog",
       "reviewedAt": "2026-12-22",
-      "answer": "HK 公开目录将 Claude Opus 5.6（claude-opus-5-6）和 Claude Sonnet 5.6（claude-sonnet-5-6）标为可用。两者均列出两个 CCMAX 分组及 anthropic、openai 端点。目录状态不等于鉴权成功、模型可用率或工具调用实测。",
+      "answer": "HK 公开目录将 Claude Opus 5.6（claude-opus-5-6，两个 CCMAX 分组与 Claude-Code-3）和 Claude Sonnet 5.6（claude-sonnet-5-6，两个 CCMAX 分组）标为可用，均声明 anthropic、openai 端点；分组随平台动态更新，以实时目录与 Key 的 /v1/models 为准。目录状态不等于鉴权成功、模型可用率或工具调用实测。",
       "source": "https://www.aifast.hk/api/pricing",
       "snapshot": "https://kkwang4444.github.io/api-status/data/claude-5-6.json",
       "scope": "仅核对公开目录和分组，未执行付费调用。"

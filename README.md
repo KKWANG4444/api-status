@@ -24,6 +24,10 @@ Gitee 保存推广内容和历史快照，不是实时状态源。查看[独立�
 
 ---
 
+## Claude Opus 5.6 与 Sonnet 5.6 API · 2026-12-22
+
+HK 公开目录将 Claude Opus 5.6（`claude-opus-5-6`）和 Claude Sonnet 5.6（`claude-sonnet-5-6`）标为可用。两者均列出两个 CCMAX 分组及 `anthropic`、`openai` 端点。目录状态不等于鉴权成功、模型可用率或工具调用实测。 [Claude 5.6 分组与接口核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=claude56-status-zh#claude-5-6)
+
 ## GPT-6.2 Astra / Sol 已上架（2026-11-18）
 
 ![Model catalog update: 2026-11-18](https://img.shields.io/badge/model_catalog-2026--11--18-blue)

@@ -9,6 +9,10 @@ keywords: AI API中转站,API中转站检测,大模型API检测,AI API状态,AI�
 
 本站由 AI快站维护，聚焦 **AI API 中转站检测、大模型 API 检测、模型状态查询与 OpenAI-compatible API 核验**。查询 GPT、Claude 或 DeepSeek API 状态时，先区分网关能否响应、具体模型能否完成请求，以及流式和工具调用是否兼容；三者不能互相替代。
 
+## Claude Opus 5.6 与 Sonnet 5.6：2026-12-22 目录核对
+
+HK 公开目录将 Claude Opus 5.6（`claude-opus-5-6`）和 Claude Sonnet 5.6（`claude-sonnet-5-6`）标为可用。两者均列出两个 CCMAX 分组及 `anthropic`、`openai` 端点。目录状态不等于鉴权成功、模型可用率或工具调用实测。 [公开目录摘录](/api-status/data/claude-5-6.json) · [Claude 5.6 分组与接口核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=pages&utm_campaign=integration-guide&utm_content=claude56-status-zh#claude-5-6)
+
 ## GPT-6.2 Astra / Sol 已上架（2026-11-18）
 
 AI快站已上架 `gpt-6.2-astra`、`gpt-6.2-sol`。[上架公告](https://www.aifast.hk/api/announcements)与[公开目录](https://www.aifast.hk/api/pricing)均已核对：两款模型标记 `available=true`，列出 `openai`、`openai-response` 端点类型。Base URL：`https://www.aifast.hk/v1`。

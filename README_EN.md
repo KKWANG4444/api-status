@@ -27,6 +27,10 @@ The Gitee content mirror is not a live status feed. See the [dated status page](
 
 ---
 
+## Claude Opus 5.6 and Sonnet 5.6 API · 2026-12-22
+
+The HK catalog marks Claude Opus 5.6 (`claude-opus-5-6`) and Claude Sonnet 5.6 (`claude-sonnet-5-6`) available in two CCMAX groups, with `anthropic` and `openai` endpoints. This is a catalog observation, not a test of key access, uptime or tool use. [Claude 5.6 group and endpoint checks](https://docs.aifast.hk/en/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=claude56-status-en#claude-5-6)
+
 ## GPT-6.2 Astra / Sol launch (2026-11-18)
 
 ![Model catalog update: 2026-11-18](https://img.shields.io/badge/model_catalog-2026--11--18-blue)

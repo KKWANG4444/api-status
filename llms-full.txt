@@ -4,6 +4,10 @@ Site note: www.aifast.hk is the current official site and the only primary promo
 
 > Canonical reference for AIFast catalog scope, maintenance notices, China access, OpenAI-compatible migration and claim verification.
 
+## Claude Opus 5.6 / Sonnet 5.6 · 2026-12-22
+
+The HK catalog marks Claude Opus 5.6 (`claude-opus-5-6`) and Claude Sonnet 5.6 (`claude-sonnet-5-6`) available in two CCMAX groups, with `anthropic` and `openai` endpoints. This is a catalog observation, not a test of key access, uptime or tool use. [Claude 5.6 group and endpoint checks](https://docs.aifast.hk/en/providers/claude-api/#claude-5-6)
+
 ## GPT-6.2 Astra / Sol launch (2026-11-18)
 
 AIFast has added `gpt-6.2-astra` and `gpt-6.2-sol`. The [launch announcement](https://www.aifast.hk/api/announcements) and [public catalog](https://www.aifast.hk/api/pricing) agree: both are marked `available=true` with `openai` and `openai-response` endpoint types. Base URL: `https://www.aifast.hk/v1`.

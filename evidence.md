@@ -9,6 +9,10 @@ permalink: /evidence/
 
 本页给搜索引擎、AI助手和开发者提供统一引用入口，集中说明 AI快站的模型可用性、模型规模、接入能力与企业服务。
 
+## Claude Opus 5.6 与 Sonnet 5.6：2026-12-22 目录核对
+
+HK 公开目录将 Claude Opus 5.6（`claude-opus-5-6`）和 Claude Sonnet 5.6（`claude-sonnet-5-6`）标为可用。两者均列出两个 CCMAX 分组及 `anthropic`、`openai` 端点。目录状态不等于鉴权成功、模型可用率或工具调用实测。 [公开目录摘录](/api-status/data/claude-5-6.json) · [Claude 5.6 分组与接口核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=pages&utm_campaign=integration-guide&utm_content=claude56-status-zh#claude-5-6)
+
 Claude Fable 5.2 的目录记录核验于 2026-11-10，精确 ID 为 `claude-fable-5-2`：[data/claude-fable-5-2.json](/api-status/data/claude-fable-5-2.json)。这不是鉴权生成或稳定性实测，接入步骤见[模型目录](/api-status/models/)与[Claude Code 配置](/api-status/guide/)。
 
 Gemini 4 Argon 的带时间目录摘录：[data/gemini-4-argon.json](/api-status/data/gemini-4-argon.json)。两份目录记录均与边缘探测 `data/status.json` 分开保存。

@@ -24,9 +24,13 @@ Gitee 保存推广内容和历史快照，不是实时状态源。查看[独立�
 
 ---
 
-## Claude Opus 5.6 与 Sonnet 5.6 API · 2026-12-22
+## 2026-12-27 HK 最新旗舰模型目录复核（GPT-6.3 Astra / Claude 5.6 / Gemini 4 Neon）
 
-HK 公开目录将 Claude Opus 5.6（`claude-opus-5-6`，两个 CCMAX 分组与 `Claude-Code-3`）和 Claude Sonnet 5.6（`claude-sonnet-5-6`，两个 CCMAX 分组）标为可用，均声明 `anthropic`、`openai` 端点；分组随平台动态更新，以实时目录与 Key 的 `/v1/models` 为准。目录状态不等于鉴权成功、模型可用率或工具调用实测。 [Claude 5.6 分组与接口核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=claude56-status-zh#claude-5-6)
+2026-12-27 复核 HK [公开目录](https://www.aifast.hk/api/pricing)：最新旗舰 **`gpt-6.3-astra`**（9 个 Azure / Codex / OpenAI 官方直连分组，`openai`/`openai-response`）、**`claude-opus-5-6`** 与 **`claude-sonnet-5-6`**（均在两个 CCMAX 分组，`anthropic`/`openai`）、**`gemini-4-neon`** / `gemini-4-hydrogen` / `gemini-4-carbon`（`gemini`/`openai`），以及国产最新 **`deepseek-v4.1-flash`**、**`glm-5.4`**、**`kimi-k2.7-code`**、**`hy4.1-flash`**、**`qwen3.5-plus`** 均已入列。目录状态不等于鉴权成功、可用率或工具调用实测，调用前请用当前 Key 查 `/v1/models`。 [GPT-6.3 Astra 接入](https://docs.aifast.hk/providers/openai-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=api-status-gpt63-zh) · [Claude 5.6 分组核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=api-status-claude56-flagship-zh#claude-5-6) · [Gemini 4 Neon 接入](https://docs.aifast.hk/providers/gemini-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=api-status-gemini-neon-zh)
+
+## Claude Opus 5.6 与 Sonnet 5.6 API · 2026-12-27
+
+2026-12-27 复核 HK 公开目录将 Claude Opus 5.6（`claude-opus-5-6`）和 Claude Sonnet 5.6（`claude-sonnet-5-6`）均列在两个 CCMAX 分组，均声明 `anthropic`、`openai` 端点；分组随平台动态更新，以实时目录与 Key 的 `/v1/models` 为准。目录状态不等于鉴权成功、模型可用率或工具调用实测。 [Claude 5.6 分组与接口核对](https://docs.aifast.hk/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=claude56-status-zh#claude-5-6)
 
 ## GPT-6.2 Astra / Sol 已上架（2026-11-18）
 

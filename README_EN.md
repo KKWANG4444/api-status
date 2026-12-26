@@ -27,9 +27,13 @@ The Gitee content mirror is not a live status feed. See the [dated status page](
 
 ---
 
-## Claude Opus 5.6 and Sonnet 5.6 API · 2026-12-22
+## 2026-12-27 HK flagship catalog recheck (GPT-6.3 Astra, Claude 5.6, Gemini 4 Neon)
 
-The HK catalog marks Claude Opus 5.6 (`claude-opus-5-6`, both CCMAX groups and `Claude-Code-3`) and Claude Sonnet 5.6 (`claude-sonnet-5-6`, both CCMAX groups) available, with `anthropic` and `openai` endpoints; groups update dynamically, so verify against live `/api/pricing` and your key's `/v1/models`. This is a catalog observation, not a test of key access, uptime or tool use. [Claude 5.6 group and endpoint checks](https://docs.aifast.hk/en/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=claude56-status-en#claude-5-6)
+Rechecked against the HK [public catalog](https://www.aifast.hk/api/pricing) on 2026-12-27: `gpt-6.3-astra` (`openai`/`openai-response` across 9 Azure, Codex, and OpenAI Direct groups), `claude-opus-5-6` and `claude-sonnet-5-6` (both in two CCMAX groups, `anthropic`/`openai`), `gemini-4-neon` / `gemini-4-hydrogen` / `gemini-4-carbon` (`gemini`/`openai`), and Chinese flagships `deepseek-v4.1-flash`, `glm-5.4`, `kimi-k2.7-code`, `hy4.1-flash`, and `qwen3.5-plus` are listed. This is a catalog observation, not a test of key access, uptime or tool use. [GPT-6.3 Astra setup](https://docs.aifast.hk/en/providers/openai-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=api-status-gpt63-en) · [Claude 5.6 setup](https://docs.aifast.hk/en/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=api-status-claude56-flagship-en#claude-5-6)
+
+## Claude Opus 5.6 and Sonnet 5.6 API · 2026-12-27
+
+Rechecked on 2026-12-27: the HK catalog marks both Claude Opus 5.6 (`claude-opus-5-6`) and Claude Sonnet 5.6 (`claude-sonnet-5-6`) available in both CCMAX groups, with `anthropic` and `openai` endpoints; groups update dynamically, so verify against live `/api/pricing` and your key's `/v1/models`. This is a catalog observation, not a test of key access, uptime or tool use. [Claude 5.6 group and endpoint checks](https://docs.aifast.hk/en/providers/claude-api/?utm_source=github&utm_medium=repository&utm_campaign=integration-guide&utm_content=claude56-status-en#claude-5-6)
 
 ## GPT-6.2 Astra / Sol launch (2026-11-18)
 

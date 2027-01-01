@@ -1,10 +1,10 @@
 {
   "status": "operational",
-  "checked_at": "2027-01-01T15:53:59.222Z",
+  "checked_at": "2027-01-01T22:06:47.366Z",
   "max_age_seconds": 3600,
-  "expires_at": "2027-01-01T16:53:59.222Z",
+  "expires_at": "2027-01-01T23:06:47.366Z",
   "status_scope": "observation_at_checked_at",
-  "duration_ms": 454,
+  "duration_ms": 458,
   "overall": true,
   "components": [
     {
@@ -13,7 +13,7 @@
       "url": "https://www.aifast.hk/",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 348,
+      "elapsed_ms": 374,
       "content_type": "text/html; charset=utf-8",
       "detail": "Expected public edge response"
     },
@@ -23,7 +23,7 @@
       "url": "https://api.aifast.hk/",
       "ok": true,
       "status": 200,
-      "elapsed_ms": 418,
+      "elapsed_ms": 410,
       "content_type": "text/html; charset=utf-8",
       "detail": "Expected public edge response"
     },
@@ -33,7 +33,7 @@
       "url": "https://www.aifast.hk/v1/models",
       "ok": true,
       "status": 401,
-      "elapsed_ms": 331,
+      "elapsed_ms": 326,
       "content_type": "application/json; charset=utf-8",
       "detail": "Expected public edge response"
     }
